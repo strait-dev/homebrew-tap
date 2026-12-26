@@ -1,3 +1,10 @@
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme-banner-dark.png">
+    <img src=".github/readme-banner-light.png" alt="Strait: durable workflows for AI agents and humans" width="100%">
+  </picture>
+</h1>
+
 # Homebrew tap for the Strait CLI
 
 [Strait](https://github.com/strait-dev/strait) runs durable workflows for AI agents and humans. This repository holds the Homebrew recipe of its [command line tool](https://github.com/strait-dev/cli).
